@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#064e3b">
+  <meta name="description" content="Experience premium short-let apartments at Prestige Grove, Ifako-Ijaiye, Lagos. Explore our apartments and make your reservation.">
+
+  <title>Prestige Grove | Luxury Short-Let Apartments</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="loader-logo">PRESTIGE GROVE</div>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <p>Experience comfort. Experience Prestige.</p>
+    <a href="https://wa.me/2348134307940">Reservations: +234 813 430 7940</a>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <a href="#home" class="logo">
+      <span class="logo-mark">P</span>
+      <span>PRESTIGE <small>GROVE</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#apartments">Apartments</a>
+      <a href="#about">About Us</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#contact">Contact</a>
+      <a href="https://wa.me/2348134307940" class="nav-book">Book a Stay</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content reveal">
+        <span class="eyebrow">WELCOME TO PRESTIGE GROVE</span>
+
+        <h1>Luxury Living.<br><em>Unforgettable Stays.</em></h1>
+
+        <p>
+          Discover a better way to stay. Enjoy beautifully
+          furnished apartments designed around your comfort,
+          privacy and convenience.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#apartments" class="btn btn-primary">Explore Apartments</a>
+          <a href="https://wa.me/2348134307940" class="btn btn-outline">Book Your Stay</a>
+        </div>
+
+        <div class="hero-note">
+          <span>✦</span> Your comfort is our priority
+        </div>
+      </div>
+
+      <div class="hero-scroll">SCROLL TO EXPLORE ↓</div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip">
+      <div><strong>✦</strong> Premium Accommodation</div>
+      <div><strong>✦</strong> Comfortable Living</div>
+      <div><strong>✦</strong> Privacy & Convenience</div>
+      <div><strong>✦</strong> Easy Reservations</div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro section" id="about">
+      <div class="intro-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1100&q=85"
+          alt="Elegant luxury apartment interior">
+        <div class="image-label">THE PRESTIGE EXPERIENCE</div>
+      </div>
+
+      <div class="intro-content reveal">
+        <span class="section-tag">ABOUT PRESTIGE GROVE</span>
+        <h2>A stay that feels<br><em>like something special.</em></h2>
+
+        <p>
+          At Prestige Grove, we believe your accommodation
+          should be more than just a place to sleep.
+          It should be an experience worth remembering.
+        </p>
+
+        <p>
+          We provide premium short-let accommodation
+          designed to give guests a welcoming, relaxing
+          and comfortable environment.
+        </p>
+
+        <a href="#apartments" class="text-link">Discover Our Apartments ↗</a>
+      </div>
+    </section>
+
+    <!-- APARTMENTS -->
+    <section class="apartments section" id="apartments">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-tag">FIND YOUR PERFECT STAY</span>
+          <h2>Explore Our <em>Apartments</em></h2>
+          <p>Beautiful spaces. Thoughtful details. Exceptional comfort.</p>
+        </div>
+
+        <a href="https://wa.me/2348134307940" class="text-link">
+          Enquire About Availability ↗
+        </a>
+      </div>
+
+      <!-- SEARCH -->
+      <div class="search-panel reveal">
+        <div class="search-field">
+          <label for="apartmentSearch">Search apartments</label>
+          <input id="apartmentSearch" type="text"
+            placeholder="Search by apartment name...">
+        </div>
+
+        <div class="search-field">
+          <label for="apartmentType">Apartment type</label>
+          <select id="apartmentType">
+            <option value="all">All Apartments</option>
+            <option value="studio">Studio</option>
+            <option value="one-bedroom">One Bedroom</option>
+            <option value="two-bedroom">Two Bedroom</option>
+            <option value="luxury">Luxury Suite</option>
+          </select>
+        </div>
+
+        <button class="search-btn" id="searchButton">Search</button>
+      </div>
+
+      <!-- APARTMENT GRID -->
+      <div class="apartment-grid" id="apartmentGrid">
+
+        <article class="apartment-card reveal"
+          data-name="Luxury Signature Suite"
+          data-type="luxury">
+
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1000&q=85"
+              alt="Luxury signature suite bedroom">
+            <span class="image-badge">PREMIUM SUITE</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="apartment-info">
+            <span class="card-location">📍 Ifako-Ijaiye, Lagos</span>
+            <h3>Luxury Signature Suite</h3>
+            <p>Elegant interiors with a relaxing atmosphere.</p>
+            <div class="card-bottom">
+              <span>Luxury Suite</span>
+              <button class="view-details">View Apartment ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="apartment-card reveal"
+          data-name="Modern Comfort Apartment"
+          data-type="one-bedroom">
+
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=85"
+              alt="Modern apartment living space">
+            <span class="image-badge">MODERN LIVING</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="apartment-info">
+            <span class="card-location">📍 Ifako-Ijaiye, Lagos</span>
+            <h3>Modern Comfort Apartment</h3>
+            <p>A beautifully styled space for a peaceful stay.</p>
+            <div class="card-bottom">
+              <span>One Bedroom</span>
+              <button class="view-details">View Apartment ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="apartment-card reveal"
+          data-name="Executive Living Space"
+          data-type="two-bedroom">
+
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1000&q=85"
+              alt="Executive apartment interior">
+            <span class="image-badge">EXECUTIVE</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="apartment-info">
+            <span class="card-location">📍 Ifako-Ijaiye, Lagos</span>
+            <h3>Executive Living Space</h3>
+            <p>Spacious interiors for an elevated experience.</p>
+            <div class="card-bottom">
+              <span>Two Bedroom</span>
+              <button class="view-details">View Apartment ↗</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="apartment-card reveal"
+          data-name="Serenity Studio"
+          data-type="studio">
+
+          <div class="apartment-image">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1000&q=85"
+              alt="Serenity studio apartment">
+            <span class="image-badge">SERENITY</span>
+            <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+          </div>
+
+          <div class="apartment-info">
+            <span class="card-location">📍 Ifako-Ijaiye, Lagos</span>
+            <h3>Serenity Studio</h3>
+            <p>A stylish and intimate space for your getaway.</p>
+            <div class="card-bottom">
+              <span>Studio</span>
+              <button class="view-details">View Apartment ↗</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-results" id="noResults" hidden>
+        No apartments found. Try another search.
+      </p>
+    </section>
+
+    <!-- EXPERIENCE BANNER -->
+    <section class="experience-banner">
+      <div class="experience-content reveal">
+        <span class="section-tag">THE ART OF HOSPITALITY</span>
+        <h2>Relax. Unwind.<br><em>Feel at Home.</em></h2>
+        <p>Every stay deserves a beautiful experience.</p>
+        <a href="https://wa.me/2348134307940" class="btn btn-light">
+          Make An Enquiry
+        </a>
+      </div>
+    </section>
+
+    <!-- AMENITIES -->
+    <section class="amenities section" id="amenities">
+      <div class="section-heading centered reveal">
+        <span class="section-tag">DESIGNED AROUND YOU</span>
+        <h2>Comfort in <em>Every Detail</em></h2>
+        <p>Enjoy the convenience and comfort of a well-appointed stay.</p>
+      </div>
+
+      <div class="amenity-grid">
+        <div class="amenity-card reveal">
+          <span>❄</span>
+          <h3>Air Conditioning</h3>
+          <p>Stay cool and comfortable.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <span>📶</span>
+          <h3>Wi-Fi</h3>
+          <p>Stay connected during your visit.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <span>🛋</span>
+          <h3>Furnished Spaces</h3>
+          <p>Relax in beautifully furnished interiors.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <span>🍽</span>
+          <h3>Kitchen Facilities</h3>
+          <p>Convenience for your everyday needs.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <span>📺</span>
+          <h3>Entertainment</h3>
+          <p>Enjoy your downtime in comfort.</p>
+        </div>
+
+        <div class="amenity-card reveal">
+          <span>🛡</span>
+          <h3>Privacy & Security</h3>
+          <p>A comfortable environment for your stay.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us section">
+      <div class="why-image reveal">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1100&q=85"
+          alt="Beautiful Prestige Grove style apartment">
+      </div>
+
+      <div class="why-content reveal">
+        <span class="section-tag">WHY PRESTIGE GROVE</span>
+        <h2>More than a stay.<br><em>It's an experience.</em></h2>
+
+        <div class="why-point">
+          <span>01</span>
+          <div>
+            <h3>Thoughtfully Designed Spaces</h3>
+            <p>Interiors created with comfort and relaxation in mind.</p>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <span>02</span>
+          <div>
+            <h3>Convenient Location</h3>
+            <p>Located in Ifako-Ijaiye, Lagos Mainland.</p>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <span>03</span>
+          <div>
+            <h3>Easy Reservations</h3>
+            <p>Contact our team directly to enquire about your stay.</p>
+          </div>
+        </div>
+
+        <div class="why-point">
+          <span>04</span>
+          <div>
+            <h3>Guest-Focused Hospitality</h3>
+            <p>We aim to make every guest feel welcome.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section">
+      <div class="section-heading centered reveal">
+        <span class="section-tag">GUEST EXPERIENCE</span>
+        <h2>Hospitality That <em>Feels Different</em></h2>
+        <p>Discover what makes a stay special.</p>
+      </div>
+
+      <div class="testimonial-placeholder reveal">
+        <span>✦</span>
+        <h3>Your experience matters.</h3>
+        <p>Guest reviews will be featured here.</p>
+      </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location-section section">
+      <div class="location-content reveal">
+        <span class="section-tag">FIND US</span>
+        <h2>Your next stay<br><em>starts here.</em></h2>
+        <p>Prestige Grove, Ifako-Ijaiye, Lagos Mainland.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Ifako-Ijaiye+Lagos+Nigeria"
+          target="_blank" rel="noopener" class="btn btn-primary">
+          Get Directions ↗
+        </a>
+      </div>
+
+      <div class="location-map reveal">
+        <iframe
+          src="https://maps.google.com/maps?q=Ifako-Ijaiye%2C%20Lagos%2C%20Nigeria&t=&z=13&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          title="Prestige Grove location map">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="final-cta">
+      <div class="reveal">
+        <span class="section-tag">YOUR COMFORT AWAITS</span>
+        <h2>Ready for a better<br><em>stay experience?</em></h2>
+        <p>Get in touch with Prestige Grove to make your enquiry.</p>
+        <a href="https://wa.me/2348134307940" class="btn btn-light">
+          Chat With Us on WhatsApp ↗
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-mark">P</span>
+          <span>PRESTIGE <small>GROVE</small></span>
+        </a>
+        <p>Premium short-let accommodation designed around comfort, privacy and exceptional hospitality.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#apartments">Apartments</a>
+        <a href="#about">About Us</a>
+        <a href="#amenities">Amenities</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Contact Us</h3>
+        <a href="https://wa.me/2348134307940">+234 813 430 7940</a>
+        <a href="https://www.instagram.com/prestigegrove/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@prestigegrove" target="_blank" rel="noopener">TikTok</a>
+        <p>Ifako-Ijaiye, Lagos Mainland.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Reservations</h3>
+        <p>Interested in staying with us?</p>
+        <a href="https://wa.me/2348134307940" class="footer-reserve">
+          Enquire Now ↗
+        </a>
+        <a href="https://www.prestigegrove.ng" target="_blank" rel="noopener">Official Website</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="currentYear"></span> Prestige Grove. All rights reserved.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/2348134307940"
+     class="floating-whatsapp"
+     target="_blank"
+     rel="noopener"
+     aria-label="Chat with Prestige Grove on WhatsApp">
+    <span>☏</span>
+  </a>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- APARTMENT DETAILS MODAL -->
+  <div class="modal" id="apartmentModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+
+      <div class="modal-gallery">
+        <img id="modalImage" src="" alt="Apartment interior">
+      </div>
+
+      <div class="modal-info">
+        <span class="section-tag">PRESTIGE GROVE</span>
+        <h2 id="modalTitle">Apartment Details</h2>
+        <p id="modalDescription"></p>
+        <div class="modal-amenities" id="modalAmenities"></div>
+
+        <a href="https://wa.me/2348134307940"
+           id="modalBook"
+           class="btn btn-primary">
+          Enquire About This Apartment ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
